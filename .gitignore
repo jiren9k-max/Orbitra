@@ -1,0 +1,14 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# local-only settings and secrets
+.env
+.env.*
+.claude/settings.local.json
+
+# tooling
+node_modules/
+.vercel/
