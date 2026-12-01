@@ -1,5 +1,5 @@
 /* =========================================================
-   ORBITRA — Digital Gravity Studio
+   MOŽE — Digital Studio
    ========================================================= */
 :root {
   --bg: #07060b;
@@ -59,11 +59,19 @@ body::after {
 
 /* ---------- logo ---------- */
 .logo-mark { width: 34px; height: 34px; fill: none; stroke-width: 3; }
-.logo-mark circle { stroke: var(--text); }
-.logo-mark ellipse { stroke: var(--lime); }
+.logo-mark .lm-ring { stroke: var(--text); }
+.logo-mark .lm-q { stroke: var(--text); stroke-linecap: round; stroke-dasharray: 40; stroke-dashoffset: 40; }
+.logo-mark .lm-qdot { fill: var(--text); stroke: none; opacity: 0; }
+.logo-mark .lm-ck { stroke: var(--lime); stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 28; stroke-dashoffset: 0; }
+/* "?" -> "✓": "Možete li?" ... "Može." (played once by JS: load + hover) */
+.logo-mark.is-asking .lm-q { animation: lmQ 1.5s var(--ease) both; }
+.logo-mark.is-asking .lm-qdot { animation: lmDot 1.5s var(--ease) both; }
+.logo-mark.is-asking .lm-ck { animation: lmCk 1.5s var(--ease) both; }
+@keyframes lmQ { 0% { stroke-dashoffset: 40; } 22%, 45% { stroke-dashoffset: 0; } 62%, 100% { stroke-dashoffset: -40; } }
+@keyframes lmDot { 0%, 12% { opacity: 0; transform: scale(0); } 24%, 45% { opacity: 1; transform: scale(1); } 55%, 100% { opacity: 0; transform: scale(0); } }
+@keyframes lmCk { 0%, 55% { stroke-dashoffset: 28; } 85%, 100% { stroke-dashoffset: 0; } }
+.logo-mark .lm-qdot { transform-box: fill-box; transform-origin: center; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-d); font-weight: 700; font-size: 20px; letter-spacing: -0.02em; }
-.brand .logo-mark { transition: transform 0.8s var(--ease); }
-.brand:hover .logo-mark { transform: rotate(180deg); }
 .brand--lg { font-size: 28px; }
 .brand--lg .logo-mark { width: 44px; height: 44px; }
 
@@ -104,7 +112,9 @@ body::after {
   clip-path: inset(0 0 0 0);
 }
 .preloader.is-done { clip-path: inset(0 0 100% 0); }
-.preloader__logo .logo-mark { width: 64px; height: 64px; animation: spin 2.4s linear infinite; }
+.preloader__logo .logo-mark { width: 64px; height: 64px; }
+.preloader__logo .logo-mark .lm-ck { stroke-dashoffset: 28; }
+.preloader__logo .logo-mark.is-asking > * { animation-delay: 0.1s; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .preloader__count { font-family: var(--font-d); font-size: clamp(64px, 12vw, 140px); font-weight: 800; letter-spacing: -0.05em; line-height: 1; }
 .preloader__count small { font-size: 0.35em; color: var(--muted); margin-left: 4px; }
@@ -201,7 +211,7 @@ body.menu-open .menu__aside { opacity: 1; transform: none; }
 .hero__title { font-family: var(--font-d); font-weight: 800; line-height: 0.86; letter-spacing: -0.055em; margin-bottom: 40px; pointer-events: none; }
 .hero__title .line { display: block; overflow: hidden; padding-bottom: 0.06em; }
 .hero__title .line { white-space: nowrap; }
-.hero__title .line:first-child { font-size: clamp(52px, 14.5vw, 232px); }
+.hero__title .line:first-child { font-size: clamp(72px, 19vw, 300px); }
 .line--outline { font-size: clamp(22px, 5.2vw, 84px); font-weight: 600; letter-spacing: -0.04em; color: transparent; -webkit-text-stroke: 1.2px rgba(244,241,250,0.6); }
 .split .ch { display: inline-block; transform: translateY(110%) rotate(8deg); transform-origin: 0 100%; transition: transform 1.1s var(--ease); }
 .is-ready .split .ch { transform: none; }
@@ -487,7 +497,7 @@ body.menu-open .menu__aside { opacity: 1; transform: none; }
 .newsletter button { width: 42px; height: 42px; border-radius: 50%; background: var(--lime); color: #000; font-size: 18px; transition: transform 0.4s var(--ease); }
 .newsletter button:hover { transform: rotate(-45deg); }
 .newsletter__msg { display: block; margin-top: 10px; color: var(--lime); min-height: 1em; }
-.footer__giant { white-space: nowrap; font-family: var(--font-d); font-weight: 800; font-size: clamp(56px, 16.5vw, 250px); letter-spacing: -0.06em; line-height: 0.8; text-align: center; margin-top: 70px; background: linear-gradient(180deg, rgba(244,241,250,0.16), rgba(244,241,250,0)); -webkit-background-clip: text; background-clip: text; color: transparent; user-select: none; }
+.footer__giant { white-space: nowrap; font-family: var(--font-d); font-weight: 800; font-size: clamp(64px, 18vw, 270px); letter-spacing: -0.06em; line-height: 0.8; text-align: center; margin-top: 70px; background: linear-gradient(180deg, rgba(244,241,250,0.16), rgba(244,241,250,0)); -webkit-background-clip: text; background-clip: text; color: transparent; user-select: none; }
 .footer__bottom { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding: 26px 0; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
 .heart { color: var(--magenta); font-style: normal; display: inline-block; animation: beat 1.4s infinite; }
 @keyframes beat { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.3); } 30% { transform: scale(1); } }

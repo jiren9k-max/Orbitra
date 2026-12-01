@@ -16,7 +16,7 @@ window.ORBITRA_CONFIG = {
   web3formsKey: "", // <-- paste your Web3Forms access key here
 
   // Shown to visitors as a fallback if sending fails or no key is set yet.
-  contactEmail: "hello@orbitra.studio",
+  contactEmail: "hello@moze.ba",
 
   // Custom animated mouse cursor (ring + "View"/"Read" bubble). false = normal mouse.
   customCursor: false,

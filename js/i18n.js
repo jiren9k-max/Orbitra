@@ -4,11 +4,11 @@
    In about.text, words wrapped in *stars* are highlighted.
    ========================================================= */
 window.ORBITRA_I18N = {
-  "meta.title": ["Orbitra — Digital Gravity Studio | Web, SEO, Ads & Branding", "Orbitra — Studio digitalne gravitacije | Web, SEO, oglašavanje i brending"],
-  "meta.desc": ["Orbitra is a digital studio building websites, SEO, performance advertising and brand identities that pull people in.", "Orbitra je digitalni studio koji gradi web stranice, SEO, digitalno oglašavanje i brend identitete koji privlače ljude."],
+  "meta.title": ["Može — Digital Studio | Web, SEO, Ads & Branding", "Može — Digitalni studio | Web, SEO, oglašavanje i brending"],
+  "meta.desc": ["Može is a digital studio from Sarajevo: websites, SEO, ad campaigns and brand identities. Whatever you need — consider it done.", "Može je digitalni studio iz Sarajeva: web stranice, SEO, oglašavanje i brend identiteti. Šta god vam treba — može."],
   "lang.switch": ["Switch language to Bosnian", "Promijeni jezik na engleski"],
 
-  "pre.label": ["Entering orbit", "Ulazak u orbitu"],
+  "pre.label": ["One moment…", "Samo trenutak…"],
 
   /* header + menu */
   "nav.services": ["Services", "Usluge"],
@@ -40,8 +40,8 @@ window.ORBITRA_I18N = {
 
   /* hero */
   "hero.pill": ["Booking projects for Q1 2027", "Primamo projekte za Q1 2027."],
-  "hero.sub": ["Digital gravity", "Digitalna gravitacija"],
-  "hero.lead": ["We design and engineer digital worlds — websites, brands and growth systems — that pull people in and don't let go.", "Dizajniramo i gradimo digitalne svjetove — web stranice, brendove i sisteme rasta — koji privlače ljude i ne puštaju ih."],
+  "hero.sub": ["Consider it done.", "Sve se može."],
+  "hero.lead": ["Websites, brands and campaigns for businesses that want to grow. You tell us the goal — we say “može” and make it happen.", "Web stranice, brendovi i kampanje za biznise koji žele rasti. Vi nam kažete cilj — mi kažemo „može“ i ostvarimo ga."],
   "hero.cta1": ["Explore services", "Pogledaj usluge"],
   "hero.cta2": ["See our work", "Naši projekti"],
   "hero.scroll": ["Scroll to explore", "Skrolaj i istraži"],
@@ -65,10 +65,10 @@ window.ORBITRA_I18N = {
   "worlds.hint": ["Move your cursor over the planet", "Pređite kursorom preko planete"],
 
   /* about */
-  "about.eyebrow": ["( About Orbitra )", "( O Orbitri )"],
+  "about.eyebrow": ["( About Može )", "( O nama )"],
   "about.text": [
-    "Orbitra is an independent digital studio. We blend strategy, design, technology and marketing into *living systems* that make brands *impossible to ignore* — and easy to choose.",
-    "Orbitra je nezavisni digitalni studio. Strategiju, dizajn, tehnologiju i marketing spajamo u *žive sisteme* zbog kojih brendove *nije moguće ignorisati* — a lako ih je izabrati.",
+    "Može is an independent digital studio. Our name means *“sure, let's do it”* — and that's how we work: strategy, design, technology and marketing combined into *living systems* that make brands *impossible to ignore.*",
+    "Može je nezavisni digitalni studio. Ime kaže sve — šta god vam treba, *može.* Strategiju, dizajn, tehnologiju i marketing spajamo u *žive sisteme* zbog kojih brendove *nije moguće ignorisati.*",
   ],
   "stat.1": ["Projects launched", "Lansiranih projekata"],
   "stat.2": ["Building on the web", "Iskustva na webu"],
@@ -83,7 +83,7 @@ window.ORBITRA_I18N = {
 
   /* services */
   "svc.eyebrow": ["( Services )", "( Usluge )"],
-  "svc.title": ["Every digital service,<br /><span class=\"grad\">one gravitational pull.</span>", "Sve digitalne usluge,<br /><span class=\"grad\">jedna sila privlačenja.</span>"],
+  "svc.title": ["Every digital service.<br /><span class=\"grad\">One simple answer: može.</span>", "Sve digitalne usluge.<br /><span class=\"grad\">Jedan odgovor: može.</span>"],
   "svc.aside": ["Web, content, visibility, advertising and identity — connected where they create the most business value together.", "Web, sadržaj, vidljivost, oglašavanje i identitet povezujemo tamo gdje zajedno stvaraju najveću poslovnu vrijednost."],
   "svc.1.title": ["Web experiences", "Web iskustva"],
   "svc.1.tags": ["Websites · Shops · Hosting", "Stranice · Shopovi · Hosting"],
@@ -108,7 +108,7 @@ window.ORBITRA_I18N = {
 
   /* work */
   "work.eyebrow": ["( Selected work )", "( Odabrani projekti )"],
-  "work.title": ["Projects that bend<br />the <span class=\"grad\">usual orbit.</span>", "Projekti koji mijenjaju<br /><span class=\"grad\">uobičajenu orbitu.</span>"],
+  "work.title": ["Projects where the answer<br />was <span class=\"grad\">“može”.</span>", "Projekti na koje smo<br />rekli <span class=\"grad\">„može“.</span>"],
   "filter.all": ["All", "Svi"],
   "filter.web": ["Web", "Web"],
   "filter.brand": ["Brand", "Brend"],
@@ -126,7 +126,7 @@ window.ORBITRA_I18N = {
 
   /* process */
   "proc.eyebrow": ["( Process )", "( Proces )"],
-  "proc.title": ["From first signal<br />to <span class=\"grad\">full orbit.</span>", "Od prvog signala<br />do <span class=\"grad\">pune orbite.</span>"],
+  "proc.title": ["From “can you?”<br />to <span class=\"grad\">“done”.</span>", "Od „možete li?“<br />do <span class=\"grad\">„gotovo“.</span>"],
   "proc.aside": ["A clear, honest process. You always know where we are, what's next and why.", "Jasan i iskren proces. Uvijek znate gdje smo, šta slijedi i zašto."],
   "proc.1.when": ["Week 1", "Sedmica 1"],
   "proc.1.t": ["Discover", "Istraživanje"],
@@ -160,7 +160,7 @@ window.ORBITRA_I18N = {
   "faq.card.btn": ["Start a quick brief", "Pokreni kratki upit"],
 
   /* blog */
-  "blog.eyebrow": ["( Orbit log )", "( Orbit blog )"],
+  "blog.eyebrow": ["( Može blog )", "( Može blog )"],
   "blog.title": ["Ideas, decisions and<br />systems behind the work.", "Ideje, odluke i<br />sistemi iza našeg rada."],
   "blog.all": ["All articles", "Svi članci"],
   "blog.aside": ["Practical notes on websites, visibility, brands and advertising — written for business owners, not developers.", "Praktični savjeti o web stranicama, vidljivosti, brendovima i oglašavanju — pisani za vlasnike biznisa, a ne za programere."],
@@ -200,23 +200,23 @@ window.ORBITRA_I18N = {
   "menu.legal": ["Legal", "Pravne informacije"],
 
   /* cta */
-  "cta.big1": ["Let's build", "Izgradimo"],
-  "cta.big2": ["your world", "vaš svijet"],
+  "cta.big1": ["Got an idea?", "Imate ideju?"],
+  "cta.big2": ["Može.", "Može."],
   "cta.eyebrow": ["( Start a project )", "( Pokrenimo projekat )"],
   "cta.title": ["Got a project we<br />should talk about?", "Imate projekat o kojem<br />trebamo razgovarati?"],
   "cta.orb": ["Start a<br />project", "Pokreni<br />projekat"],
 
   /* footer */
-  "foot.tag": ["Digital gravity studio. Websites, SEO, ads and brands that pull people in.", "Studio digitalne gravitacije. Web stranice, SEO, oglasi i brendovi koji privlače ljude."],
-  "foot.nl": ["Orbit log, monthly", "Orbit blog, jednom mjesečno"],
+  "foot.tag": ["Digital studio from Sarajevo. Websites, SEO, ads and brands — whatever you need, može.", "Digitalni studio iz Sarajeva. Web stranice, SEO, oglasi i brendovi — šta god vam treba, može."],
+  "foot.nl": ["Može blog, monthly", "Može blog, jednom mjesečno"],
   "foot.nl.ph": ["your@email.com", "vas@email.com"],
   "foot.nl.btn": ["Subscribe", "Prijavi se"],
-  "foot.nl.ok": ["You're in orbit. ✦ See you next month.", "U orbiti ste. ✦ Vidimo se sljedeći mjesec."],
+  "foot.nl.ok": ["You're in. ✦ See you next month.", "Prijavljeni ste. ✦ Vidimo se sljedeći mjesec."],
   "foot.sitemap": ["Sitemap", "Mapa stranice"],
   "foot.services": ["Services", "Usluge"],
   "foot.contact": ["Contact", "Kontakt"],
   "foot.time": ["Local time", "Lokalno vrijeme"],
-  "foot.made": ["Designed in orbit", "Dizajnirano u orbiti"],
+  "foot.made": ["Made in Sarajevo", "Napravljeno u Sarajevu"],
   "foot.top": ["Back to top ↑", "Nazad na vrh ↑"],
 
   /* brief modal */

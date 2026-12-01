@@ -78,6 +78,16 @@
   }
 
   /* =========================================================
+     LOGO — "?" turns into "✓" (plays once; again on hover)
+     ========================================================= */
+  function playLogo(svg) {
+    if (!svg || svg.classList.contains("is-asking")) return;
+    svg.classList.add("is-asking");
+    svg.querySelector(".lm-ck").addEventListener("animationend", () => svg.classList.remove("is-asking"), { once: true });
+  }
+  $$(".brand").forEach((b) => b.addEventListener("mouseenter", () => playLogo(b.querySelector(".logo-mark"))));
+
+  /* =========================================================
      PRELOADER
      ========================================================= */
   const preCount = $("#preCount"), preBar = $("#preBar"), pre = $("#preloader");
@@ -100,6 +110,7 @@
         ready = true;
         U && U.pulse(0.6);
         routeNow();
+        setTimeout(() => playLogo($(".header .logo-mark")), 500);
       }, 250);
       return;
     }
@@ -569,7 +580,7 @@
       </section>` : ""}
       ${ctaBlock(t("case.cta"))}
       ${nextLink(`#/work/${next.id}`, `${t("case.next")} — ${pad(((i + 1) % n) + 1)}`, next.name, next.colors)}`;
-    return { html, title: `${p.name} — Orbitra` };
+    return { html, title: `${p.name} — Može` };
   }
 
   /* ---------- service page ---------- */
@@ -619,7 +630,7 @@
       </section>` : ""}
       ${ctaBlock(t("svcp.cta"))}
       ${nextLink(`#/services/${next.id}`, `${t("svcp.next")} — ${pad(((i + 1) % n) + 1)}`, L(next.title), next.colors)}`;
-    return { html, title: `${L(s.title)} — Orbitra` };
+    return { html, title: `${L(s.title)} — Može` };
   }
 
   /* ---------- blog ---------- */
@@ -633,7 +644,7 @@
       </section>
       <section class="container page-body"><div class="posts">${sortedPosts().map(postCard).join("")}</div></section>
       ${ctaBlock(t("blog.cta"))}`;
-    return { html, title: "Blog — Orbitra" };
+    return { html, title: "Blog — Može" };
   }
   function block(b) {
     if (b.h2) return `<h2>${esc(b.h2)}</h2>`;
@@ -662,7 +673,7 @@
       </article>
       ${ctaBlock(t("blog.cta"))}
       ${nextLink(`#/blog/${next.slug}`, t("blog.next"), L(next.title), [next.art.a, next.art.b, "#0d0b14"])}`;
-    return { html, title: `${L(p.title)} — Orbitra` };
+    return { html, title: `${L(p.title)} — Može` };
   }
 
   /* ---------- legal ---------- */
@@ -685,7 +696,7 @@
         </section>`).join("")}
         <p class="legal__switch"><a href="#/${other}" data-replace>${t("legal." + other)} →</a></p>
       </section>`;
-    return { html, title: `${t("legal." + id)} — Orbitra` };
+    return { html, title: `${t("legal." + id)} — Može` };
   }
 
   /* ---------- open / close / navigate ---------- */
@@ -814,7 +825,7 @@
       const res = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({ access_key: CFG.web3formsKey, from_name: "Orbitra website", ...fields }),
+        body: JSON.stringify({ access_key: CFG.web3formsKey, from_name: "Može website", ...fields }),
         signal: ctrl.signal,
       });
       const data = await res.json().catch(() => ({}));
@@ -948,7 +959,7 @@
     const r = await sendEmail({
       subject: `${EN("form.subject.nl")} — ${email}`,
       email,
-      message: `${email} subscribed to the Orbit log newsletter.`,
+      message: `${email} subscribed to the Može blog newsletter.`,
       language: lang === "bs" ? "Bosnian" : "English",
       botcheck: false,
     });

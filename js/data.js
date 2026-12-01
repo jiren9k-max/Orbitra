@@ -206,7 +206,7 @@ window.ORBITRA_DATA = {
     {
       project: "lumen", name: "Mia Kovač", initials: "MK", hue: 265,
       role: { en: "Founder · Lumen Coffee Roasters", bs: "Osnivačica · Lumen Coffee Roasters" },
-      quote: { en: "Orbitra rebuilt our shop from scratch and sales doubled in the first quarter. They think like owners, not vendors.", bs: "Orbitra je napravila naš shop od nule i prodaja se udvostručila već u prvom kvartalu. Razmišljaju kao vlasnici, a ne kao dobavljači." },
+      quote: { en: "Može rebuilt our shop from scratch and sales doubled in the first quarter. They think like owners, not vendors.", bs: "Ekipa iz Može napravila je naš shop od nule i prodaja se udvostručila već u prvom kvartalu. Razmišljaju kao vlasnici, a ne kao dobavljači." },
       metrics: [
         { v: "+212%", en: "Online revenue", bs: "Online prihod" },
         { v: { en: "2024 — now", bs: "2024 — danas" }, en: "Partnership", bs: "Saradnja" },
